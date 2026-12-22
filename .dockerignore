@@ -1,0 +1,9 @@
+.git
+.env
+.env.example
+storage/logs/*.log
+storage/receipts/*
+storage/exports/*
+tests
+docs
+README.md

@@ -1,0 +1,8 @@
+.env
+storage/logs/*
+storage/receipts/*
+storage/exports/*
+!storage/receipts/.gitkeep
+!storage/exports/.gitkeep
+!storage/logs/.gitkeep
+vendor/
