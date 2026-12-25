@@ -3,6 +3,9 @@
 [English Guide](#english-guide) | [中文运行与配置指南](#中文运行与配置指南)
 
 ---
+<img width="740" height="487" alt="image" src="https://github.com/user-attachments/assets/2a747e75-3602-4b96-8c3c-e9f1dd34c004" />
+---
+
 
 <a id="english-guide"></a>
 ## English Guide
