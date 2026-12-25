@@ -302,3 +302,13 @@ Company Admin	admin@demo.my	TcMY!62ed4ab627	公司 SSM/TIN 资料、部门/项�
 Manager	      manager@demo.my	TcMY!Ceb7c75e96	SALES 部门出差审批、报销一级审批、预支审批、部门预算
 Finance	      finance@demo.my	TcMY!955623c777	收据与 e-Invoice 核验、财务终审、预支结算、打款登记、CSV/PDF 导出
 Employee	    employee@demo.my	TcMY!3d14ca6369	提交出差、多币种与里程报销、上传收据、申请预支款
+
+---
+
+## License
+
+This repository is provided for learning, reference, and non-commercial use only, under the [Creative Commons Attribution-NonCommercial 4.0 International License (CC BY-NC 4.0)](LICENSE).
+
+You are free to read, study, and adapt the code for non-commercial purposes with attribution. **Commercial use is not permitted** without prior written permission from the author.
+
+See the [LICENSE](LICENSE) file for the full terms.
